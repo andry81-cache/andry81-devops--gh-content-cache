@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-11-27T07:44:56Z'
+  timestamp: '2026-11-29T06:45:24Z'
 
   entries:
 
@@ -16,25 +16,25 @@ content-index:
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
               md5-hash: ead2e6812c2b2ff25f5b9633593924e1
-              timestamp: '2026-11-27T07:44:30Z'
+              timestamp: '2026-11-29T06:45:16Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 330385db53c1ef674f73f8b56cf881a5
-              timestamp: '2026-11-27T07:44:33Z'
+              timestamp: '2026-11-29T06:45:17Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
               md5-hash: 3583345f72ea2289ec2a473a03224e37
-              timestamp: '2026-11-27T07:44:35Z'
+              timestamp: '2026-11-29T06:45:17Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 330385db53c1ef674f73f8b56cf881a5
-              timestamp: '2026-11-27T07:44:36Z'
+              timestamp: '2026-11-29T06:45:18Z'
               size: 1239
 
         - dir: repo/andry81-devops/gh-action--git-checkout/badges/traffic/clones
@@ -43,26 +43,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 561733063a5ed543b2d78fce6749d46c
-              timestamp: '2026-11-27T07:44:39Z'
+              md5-hash: bab797a89142312ad9c7eec7ca477b04
+              timestamp: '2026-11-29T06:45:19Z'
               size: 2492
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: c70a0f5bd2e7ed9b63432de1eac4cd6a
-              timestamp: '2026-11-27T07:44:42Z'
+              md5-hash: 18bef898fbdecfb21284304a23e19a69
+              timestamp: '2026-11-29T06:45:19Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 25d9aa8a6b1e30270e7a6bb98b72b782
-              timestamp: '2026-11-27T07:44:44Z'
+              md5-hash: 191aef307dc3c7b08a686a4c67b6a4eb
+              timestamp: '2026-11-29T06:45:20Z'
               size: 2495
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--git-checkout--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: c70a0f5bd2e7ed9b63432de1eac4cd6a
-              timestamp: '2026-11-27T07:44:47Z'
+              md5-hash: 18bef898fbdecfb21284304a23e19a69
+              timestamp: '2026-11-29T06:45:20Z'
               size: 1239
 
         - dir: repo/andry81-devops/gh-action--git-checkout/badges/metrics
@@ -72,19 +72,19 @@ content-index:
             - file: commits-since-latest.svg
               queried-url: https://img.shields.io/github/commits-since/andry81-devops/gh-action--git-checkout/latest?sort=semver&label=Github%20commits%20since%20latest
               md5-hash: f4c4f9f265c18b1108a815f9582964e2
-              timestamp: '2026-11-27T07:44:50Z'
+              timestamp: '2026-11-29T06:45:21Z'
               size: 1373
 
             - file: latest-release-name.svg
               queried-url: https://img.shields.io/github/v/release/andry81-devops/gh-action--git-checkout?include_prereleases&label=latest
               md5-hash: 325ef9c3b98e6c6d63f6fb028df3c9de
-              timestamp: '2026-11-27T07:44:52Z'
+              timestamp: '2026-11-29T06:45:22Z'
               size: 1285
 
             - file: github-all-releases.svg
               queried-url: https://img.shields.io/github/downloads/andry81-devops/gh-action--git-checkout/total?label=Github%20dl|all&logo=github
               md5-hash: 1bb08485572ce4b22e83204e4cfb77c0
-              timestamp: '2026-11-27T07:44:54Z'
+              timestamp: '2026-11-29T06:45:22Z'
               size: 2495
 
         - dir: repo/andry81-devops/gh-action--git-checkout/badges/metrics
@@ -94,11 +94,11 @@ content-index:
             - file: shields-repo-size.svg
               queried-url: https://img.shields.io/github/repo-size/andry81-devops/gh-action--git-checkout?logo=github
               md5-hash: e9ec40fddaed93c560c82e1588002fff
-              timestamp: '2026-11-27T07:44:56Z'
+              timestamp: '2026-11-29T06:45:23Z'
               size: 2500
 
             - file: shields-code-size.svg
               queried-url: https://img.shields.io/github/languages/code-size/andry81-devops/gh-action--git-checkout?logo=github
               md5-hash: 5488f9dff2f2f33692ff449cbf1ab7d5
-              timestamp: '2026-11-27T07:44:56Z'
+              timestamp: '2026-11-29T06:45:24Z'
               size: 2485

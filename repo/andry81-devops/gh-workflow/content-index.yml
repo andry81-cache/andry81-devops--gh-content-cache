@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-12-12T12:39:55Z'
+  timestamp: '2026-12-13T10:29:07Z'
 
   entries:
 
@@ -16,25 +16,25 @@ content-index:
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
               md5-hash: 26aa9c2d3aed4bab29b0d3454addacf6
-              timestamp: '2026-12-12T12:39:43Z'
+              timestamp: '2026-12-13T10:28:57Z'
               size: 2487
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 77c55a6a22107447f9eab9a84bc4cef1
-              timestamp: '2026-12-12T12:39:44Z'
+              timestamp: '2026-12-13T10:28:58Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
               md5-hash: 6b2a1b509b9c2370e4724640ce225324
-              timestamp: '2026-12-12T12:39:45Z'
+              timestamp: '2026-12-13T10:28:58Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 77c55a6a22107447f9eab9a84bc4cef1
-              timestamp: '2026-12-12T12:39:46Z'
+              timestamp: '2026-12-13T10:28:59Z'
               size: 1239
 
         - dir: repo/andry81-devops/gh-workflow/badges/traffic/clones
@@ -43,26 +43,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 726579071b00b43761714b1b30fa6769
-              timestamp: '2026-12-12T12:39:47Z'
+              md5-hash: 76c59f81aba03a520e00eb317311c7fe
+              timestamp: '2026-12-13T10:29:00Z'
               size: 2505
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: da6553d5883b8fd28f42629707de01a9
-              timestamp: '2026-12-12T12:39:48Z'
+              md5-hash: 5f5c62a37ef4100846904e42b5c9f115
+              timestamp: '2026-12-13T10:29:01Z'
               size: 1257
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: e926e2f73b22867b8b868722f93a4815
-              timestamp: '2026-12-12T12:39:49Z'
+              md5-hash: bb455468b76ba4d370aa0b2eac831d8e
+              timestamp: '2026-12-13T10:29:01Z'
               size: 2495
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-workflow--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: 309aa82383d72ee69f1734ff6d04ee43
-              timestamp: '2026-12-12T12:39:50Z'
+              md5-hash: bf6c747f8691900ff00b434b748f0ea5
+              timestamp: '2026-12-13T10:29:02Z'
               size: 1247
 
         - dir: repo/andry81-devops/gh-workflow/badges/metrics
@@ -72,19 +72,19 @@ content-index:
             - file: commits-since-latest.svg
               queried-url: https://img.shields.io/github/commits-since/andry81-devops/gh-workflow/latest?sort=semver&label=Github%20commits%20since%20latest
               md5-hash: f4c4f9f265c18b1108a815f9582964e2
-              timestamp: '2026-12-12T12:39:51Z'
+              timestamp: '2026-12-13T10:29:04Z'
               size: 1373
 
             - file: latest-release-name.svg
               queried-url: https://img.shields.io/github/v/release/andry81-devops/gh-workflow?include_prereleases&label=latest
               md5-hash: 44d1f48cb3ab12f85883f4ab8ed3ba22
-              timestamp: '2026-12-12T12:39:52Z'
+              timestamp: '2026-12-13T10:29:04Z'
               size: 1285
 
             - file: github-all-releases.svg
               queried-url: https://img.shields.io/github/downloads/andry81-devops/gh-workflow/total?label=Github%20dl|all&logo=github
               md5-hash: 1bb08485572ce4b22e83204e4cfb77c0
-              timestamp: '2026-12-12T12:39:53Z'
+              timestamp: '2026-12-13T10:29:05Z'
               size: 2495
 
         - dir: repo/andry81-devops/gh-workflow/badges/metrics
@@ -94,11 +94,11 @@ content-index:
             - file: shields-repo-size.svg
               queried-url: https://img.shields.io/github/repo-size/andry81-devops/gh-workflow?logo=github
               md5-hash: cf2ad157d735ba13078f8ed366deef65
-              timestamp: '2026-12-12T12:39:54Z'
+              timestamp: '2026-12-13T10:29:06Z'
               size: 2508
 
             - file: shields-code-size.svg
               queried-url: https://img.shields.io/github/languages/code-size/andry81-devops/gh-workflow?logo=github
               md5-hash: 4fcfbd51f8e5c38e8581550c94c6c825
-              timestamp: '2026-12-12T12:39:55Z'
+              timestamp: '2026-12-13T10:29:07Z'
               size: 2518

@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-12-22T06:00:23Z'
+  timestamp: '2026-12-23T05:25:08Z'
 
   entries:
 
@@ -15,26 +15,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 1f4935bbbd3e3fa60ab19954e1dda54a
-              timestamp: '2026-12-22T06:00:15Z'
+              md5-hash: 07299e3dece1aa15466a5c692e8dbd66
+              timestamp: '2026-12-23T05:24:59Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 7d821cbb33b44f605908bfd11548a75e
-              timestamp: '2026-12-22T06:00:16Z'
+              timestamp: '2026-12-23T05:25:00Z'
               size: 1247
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 4939ca0249c9dad22636ced1b1d67d07
-              timestamp: '2026-12-22T06:00:16Z'
+              md5-hash: 00b85b593d34ccc3d2134c65abcf51b6
+              timestamp: '2026-12-23T05:25:01Z'
               size: 2477
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 29af6b233a4c6ed1bbdc1710e3924d62
-              timestamp: '2026-12-22T06:00:17Z'
+              md5-hash: 06fffc032e30fa1fd2ab835921d6e44c
+              timestamp: '2026-12-23T05:25:01Z'
               size: 1247
 
         - dir: repo/andry81-devops/gh-action--accum-inpage-downloads/badges/traffic/clones
@@ -43,26 +43,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 83edb639347da0e7404c8e0ad39200f6
-              timestamp: '2026-12-22T06:00:17Z'
+              md5-hash: 29e30ae2a4f21fbaf273ea79ecd2ae26
+              timestamp: '2026-12-23T05:25:02Z'
               size: 2492
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/clones/latest.json?raw=True
               md5-hash: 29af6b233a4c6ed1bbdc1710e3924d62
-              timestamp: '2026-12-22T06:00:18Z'
+              timestamp: '2026-12-23T05:25:02Z'
               size: 1247
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: e7dafb779452ee47d259bc36e2351746
-              timestamp: '2026-12-22T06:00:19Z'
+              md5-hash: c1c9329b4d1d368ac5f50fa95047488b
+              timestamp: '2026-12-23T05:25:03Z'
               size: 2495
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-inpage-downloads--gh-stats/raw/master/traffic/clones/latest.json?raw=True
               md5-hash: 29af6b233a4c6ed1bbdc1710e3924d62
-              timestamp: '2026-12-22T06:00:19Z'
+              timestamp: '2026-12-23T05:25:04Z'
               size: 1247
 
         - dir: repo/andry81-devops/gh-action--accum-inpage-downloads/badges/metrics
@@ -72,19 +72,19 @@ content-index:
             - file: commits-since-latest.svg
               queried-url: https://img.shields.io/github/commits-since/andry81-devops/gh-action--accum-inpage-downloads/latest?sort=semver&label=Github%20commits%20since%20latest
               md5-hash: f4c4f9f265c18b1108a815f9582964e2
-              timestamp: '2026-12-22T06:00:20Z'
+              timestamp: '2026-12-23T05:25:05Z'
               size: 1373
 
             - file: latest-release-name.svg
               queried-url: https://img.shields.io/github/v/release/andry81-devops/gh-action--accum-inpage-downloads?include_prereleases&label=latest
               md5-hash: f5da5a3baf86436af2858ffbe526c6b9
-              timestamp: '2026-12-22T06:00:21Z'
+              timestamp: '2026-12-23T05:25:06Z'
               size: 1285
 
             - file: github-all-releases.svg
               queried-url: https://img.shields.io/github/downloads/andry81-devops/gh-action--accum-inpage-downloads/total?label=Github%20dl|all&logo=github
               md5-hash: 1bb08485572ce4b22e83204e4cfb77c0
-              timestamp: '2026-12-22T06:00:21Z'
+              timestamp: '2026-12-23T05:25:06Z'
               size: 2495
 
         - dir: repo/andry81-devops/gh-action--accum-inpage-downloads/badges/metrics
@@ -94,11 +94,11 @@ content-index:
             - file: shields-repo-size.svg
               queried-url: https://img.shields.io/github/repo-size/andry81-devops/gh-action--accum-inpage-downloads?logo=github
               md5-hash: b8d3d15ed6f6f5831a4765b8a12e2523
-              timestamp: '2026-12-22T06:00:22Z'
+              timestamp: '2026-12-23T05:25:07Z'
               size: 2500
 
             - file: shields-code-size.svg
               queried-url: https://img.shields.io/github/languages/code-size/andry81-devops/gh-action--accum-inpage-downloads?logo=github
               md5-hash: 5488f9dff2f2f33692ff449cbf1ab7d5
-              timestamp: '2026-12-22T06:00:23Z'
+              timestamp: '2026-12-23T05:25:08Z'
               size: 2485

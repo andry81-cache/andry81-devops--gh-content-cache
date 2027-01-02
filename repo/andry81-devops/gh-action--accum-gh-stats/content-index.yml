@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2027-01-01T05:39:02Z'
+  timestamp: '2027-01-02T05:01:36Z'
 
   entries:
 
@@ -15,26 +15,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: c8bafd6bdccd5e114a7a5ae6605cf9fe
-              timestamp: '2027-01-01T05:38:54Z'
+              md5-hash: 4b26298ee100bf37d56d1e1bb8e1091e
+              timestamp: '2027-01-02T05:01:28Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: e78a28ca33dd978c14eeb5f9dd76b042
-              timestamp: '2027-01-01T05:38:55Z'
+              md5-hash: e15ce51c0b052d377522d7226236d70f
+              timestamp: '2027-01-02T05:01:28Z'
               size: 1247
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 88c4af33f18ae2b238fef7d22648dbd8
-              timestamp: '2027-01-01T05:38:55Z'
+              md5-hash: 1f0e7639d307695b0195cee5e95b48bb
+              timestamp: '2027-01-02T05:01:29Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 1ff61d922650ce716aaf45266b25d975
-              timestamp: '2027-01-01T05:38:56Z'
+              md5-hash: dac44fa23b6017be1b58d08e558ed85d
+              timestamp: '2027-01-02T05:01:30Z'
               size: 1247
 
         - dir: repo/andry81-devops/gh-action--accum-gh-stats/badges/traffic/clones
@@ -44,26 +44,26 @@ content-index:
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
               md5-hash: bf9acbd7abb40d9ba1f1457aa0259967
-              timestamp: '2027-01-01T05:38:57Z'
+              timestamp: '2027-01-02T05:01:30Z'
               size: 2492
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: bf6c747f8691900ff00b434b748f0ea5
-              timestamp: '2027-01-01T05:38:57Z'
-              size: 1247
+              md5-hash: 837089a6e5de2b3a93d8994edbf8ccf1
+              timestamp: '2027-01-02T05:01:31Z'
+              size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
               md5-hash: bce1d23cf4fcf756edfe5ddfe9cf3466
-              timestamp: '2027-01-01T05:38:58Z'
+              timestamp: '2027-01-02T05:01:31Z'
               size: 2495
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/gh-action--accum-gh-stats--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: bf6c747f8691900ff00b434b748f0ea5
-              timestamp: '2027-01-01T05:38:58Z'
-              size: 1247
+              md5-hash: 837089a6e5de2b3a93d8994edbf8ccf1
+              timestamp: '2027-01-02T05:01:32Z'
+              size: 1239
 
         - dir: repo/andry81-devops/gh-action--accum-gh-stats/badges/metrics
 
@@ -72,19 +72,19 @@ content-index:
             - file: commits-since-latest.svg
               queried-url: https://img.shields.io/github/commits-since/andry81-devops/gh-action--accum-gh-stats/latest?sort=semver&label=Github%20commits%20since%20latest
               md5-hash: f4c4f9f265c18b1108a815f9582964e2
-              timestamp: '2027-01-01T05:38:59Z'
+              timestamp: '2027-01-02T05:01:33Z'
               size: 1373
 
             - file: latest-release-name.svg
               queried-url: https://img.shields.io/github/v/release/andry81-devops/gh-action--accum-gh-stats?include_prereleases&label=latest
               md5-hash: f5da5a3baf86436af2858ffbe526c6b9
-              timestamp: '2027-01-01T05:39:00Z'
+              timestamp: '2027-01-02T05:01:34Z'
               size: 1285
 
             - file: github-all-releases.svg
               queried-url: https://img.shields.io/github/downloads/andry81-devops/gh-action--accum-gh-stats/total?label=Github%20dl|all&logo=github
               md5-hash: 1bb08485572ce4b22e83204e4cfb77c0
-              timestamp: '2027-01-01T05:39:00Z'
+              timestamp: '2027-01-02T05:01:34Z'
               size: 2495
 
         - dir: repo/andry81-devops/gh-action--accum-gh-stats/badges/metrics
@@ -94,11 +94,11 @@ content-index:
             - file: shields-repo-size.svg
               queried-url: https://img.shields.io/github/repo-size/andry81-devops/gh-action--accum-gh-stats?logo=github
               md5-hash: ad3b3469e393a6dedbd11be30b336019
-              timestamp: '2027-01-01T05:39:01Z'
+              timestamp: '2027-01-02T05:01:35Z'
               size: 2500
 
             - file: shields-code-size.svg
               queried-url: https://img.shields.io/github/languages/code-size/andry81-devops/gh-action--accum-gh-stats?logo=github
               md5-hash: 5488f9dff2f2f33692ff449cbf1ab7d5
-              timestamp: '2027-01-01T05:39:02Z'
+              timestamp: '2027-01-02T05:01:36Z'
               size: 2485
